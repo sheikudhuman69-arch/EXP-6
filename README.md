@@ -2,7 +2,7 @@
 
 | **Name:** | Sheik Udhuman M| **Reg. No.:** | 212225040407|
 |---|---|---|---|
-| **Date:** |01/12/2026 | **Batch / Section:** | |
+| **Date:** |01/12/2026 | **Batch / Section:** |26OD2248 |
 
 ---
 
